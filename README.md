@@ -1,13 +1,13 @@
 # Hello, I'm Maksym 👋
 
 ## About Me
-- 🔭 I'm currently working on improving my programming skills
-- 🌱 Learning new technologies and frameworks, with a focus on AI development
-- 👯 Open to collaborate on interesting projects
-- 🎓 Starting my first year at Taras Shevchenko National University College in Kyiv, Ukraine
+- 🔭 I'm currently working on improving my programming skills and building full-stack applications
+- 🌱 Constantly learning new technologies, with a focus on AI development and modern frameworks
+- 👯 Open to collaborate on interesting open-source projects
+- 🎓 Just completed my 1st year at the Optical-Mechanical College of Taras Shevchenko National University of Kyiv (ВСП «ОМФК КНУ ім. Тараса Шевченка»)
 - 📫 How to reach me: maksim.lysak2010@gmail.com or Telegram @maximilandriy
-- ⚡ Fun fact: Just graduated from 9th grade and moving to college!
-- 🤖 Currently developing my skills in Artificial Intelligence and machine learning
+- ⚡ Fun fact: I balance college studies with building web apps and exploring languages like Rust
+- 🤖 Currently diving deeper into Artificial Intelligence and machine learning integrations
 
 ## Skills and Technologies
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -35,11 +35,3 @@
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Maks0101aps&show_icons=true&theme=tokyonight)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Maks0101aps&layout=compact&theme=tokyonight)
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Maks0101aps&theme=tokyonight)
-
-## Contact Me
-[![Gmail](https://img.shields.io/badge/-Gmail-EA4335?style=for-the-badge&logo=Gmail&logoColor=white&link=mailto:maksim.lysak2010@gmail.com)](mailto:maksim.lysak2010@gmail.com)
-[![Telegram](https://img.shields.io/badge/-Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&link=https://t.me/maximilandriy)](https://t.me/maximilandriy)
-
-<!--
-You can edit this template by adding or removing sections according to your preferences.
--->
