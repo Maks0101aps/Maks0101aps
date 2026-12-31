@@ -1,4 +1,3 @@
-```md
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:312e81,100:6366f1&height=200&section=header&text=Maksym%20Lysak&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20Product%20Builder&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
@@ -202,4 +201,3 @@ Programming competition platform with team management, tournaments and judging w
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:312e81,100:09090b&height=100&section=footer" width="100%" />
 
 </div>
-```
